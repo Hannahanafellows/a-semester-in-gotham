@@ -47,7 +47,7 @@ html,body{height:100%}body{font-family:Georgia,'Times New Roman',serif;backgroun
 #daymenu{position:absolute;inset:0;z-index:7;display:none}
 #daymenu .datebar{position:absolute;top:12px;right:14px;background:linear-gradient(180deg,rgba(24,36,78,.95),rgba(12,18,44,.97));border:2px solid #ffd98a;border-radius:10px;padding:7px 20px;font-size:clamp(16px,3vw,24px);letter-spacing:1px;box-shadow:0 6px 18px rgba(0,0,0,.55)}
 #daymenu .datebar b{color:#ffd98a}
-#daymenu .grid{position:absolute;top:17%;right:4%;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:min(46%,430px)}
+#daymenu .grid{position:absolute;top:15%;right:3%;display:grid;grid-template-columns:repeat(5,1fr);gap:9px;width:min(58%,560px)}
 #daymenu .icon{aspect-ratio:1;border-radius:18%;border:2px solid rgba(255,255,255,.65);cursor:pointer;color:#fff;font-family:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:clamp(20px,4.4vw,34px);box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 -8px 14px rgba(0,0,0,.25);transition:transform .12s}
 #daymenu .icon small{font-size:clamp(8px,1.5vw,11px);letter-spacing:.5px;text-transform:uppercase;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 #daymenu .icon.sel{outline:3px solid #ffd98a;transform:scale(1.07)}
@@ -465,7 +465,7 @@ function weekday(day,week,onFriday){week=week||1;onFriday=onFriday||fridayNight;
     say('','Gabriel stares at his phone for a full minute before typing.',{bg:'dorm',day,place:'Gabriel\'s dorm',dick:false});
     const options=[
      {label:'“Hypothetically, what does one wear to impress a Grayson?”',effect:()=>{gain('charm');love()},then:()=>{say('Dick (text)','“Hypothetically? Whatever you wore Monday. I\'ve been thinking about it since.”');done();}}];
-    if(week>=5&&day!=='Friday'&&Math.floor(S.affection/8)>=5)options.push(
+    if(day!=='Friday'&&Math.floor(S.affection/8)>=5)options.push(
      {label:'💙 “Sleep over tonight?”',effect:()=>{gain('courage');love()},then:()=>{
        say('Dick (text)','“...Say less, prince. Twenty minutes. I\'m bringing snacks you actually eat.”');
        say('','Nineteen minutes later: three taps, a pause, two more. Dick, hoodie, duffel bag, and a grin he is not even trying to hide.',{expr:'smile'});
